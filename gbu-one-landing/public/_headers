@@ -1,0 +1,14 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/brand/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/avatars/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/landing-shots/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/auth/config.js
+  Cache-Control: public, max-age=300

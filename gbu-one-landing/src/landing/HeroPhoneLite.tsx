@@ -42,6 +42,8 @@ export function HeroPhoneLite({
                   key={`${screen.key}-${isDark ? 'dark' : 'light'}`}
                   src={src}
                   alt={`GBU One ${screen.label} screen`}
+                  fetchPriority="high"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   initial={{ opacity: 0.35, scale: 1.015 }}
                   animate={{ opacity: 1, scale: 1 }}

@@ -145,6 +145,8 @@ export function SchoolPickerSection({ isDark, onNotify }: SchoolPickerSectionPro
                         key={activeAvatar?.id}
                         src={activeAvatar?.src}
                         alt={`${activeAvatar?.label} avatar for ${school.code}`}
+                        loading="lazy"
+                        decoding="async"
                         referrerPolicy="no-referrer"
                         initial={{ opacity: 0.4, scale: 0.92 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -252,6 +254,8 @@ export function SchoolPickerSection({ isDark, onNotify }: SchoolPickerSectionPro
                       <img
                         src={avatar.src}
                         alt={avatar.label}
+                        loading="lazy"
+                        decoding="async"
                         referrerPolicy="no-referrer"
                         className="w-16 h-16 rounded-full object-cover mb-2.5 border"
                         style={{ borderColor: 'var(--l-border-glass)' }}

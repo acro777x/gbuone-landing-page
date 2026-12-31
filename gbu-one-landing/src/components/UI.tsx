@@ -51,7 +51,7 @@ export function LogoMark({
 }) {
   const detectedDark = useIsDark();
   const resolvedDark = variant === 'dark' ? true : variant === 'light' ? false : (isDark ?? detectedDark);
-  const src = resolvedDark ? '/brand/mark-dark.png' : '/brand/mark-light.png';
+  const src = resolvedDark ? '/brand/mark-dark.webp' : '/brand/mark-light.webp';
 
   return (
     <img

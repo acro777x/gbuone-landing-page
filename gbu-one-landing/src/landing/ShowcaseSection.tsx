@@ -206,6 +206,8 @@ export function ShowcaseSection({ isDark }: ShowcaseSectionProps) {
                           key={`${active.key}-${isDark ? 'd' : 'l'}`}
                           src={imgSrc}
                           alt={`GBU One ${active.tabLabel} screenshot`}
+                          loading="lazy"
+                          decoding="async"
                           referrerPolicy="no-referrer"
                           initial={{ opacity: 0.25, y: 8 }}
                           animate={{ opacity: 1, y: 0 }}

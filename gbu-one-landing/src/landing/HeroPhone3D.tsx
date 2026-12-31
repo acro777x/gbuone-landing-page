@@ -196,21 +196,8 @@ export default function HeroPhone3D({
       HERO_SCREENS.find((s) => s.key === stateRef.current.activeScreen) ?? HERO_SCREENS[0];
     applyScreenTexture(stateRef.current.isDark ? initScreen.darkSrc : initScreen.lightSrc);
 
-    // Preload other screen textures quietly for crisp switching
-    HERO_SCREENS.forEach((scr) => {
-      if (scr.key !== initScreen.key) {
-        const url = stateRef.current.isDark ? scr.darkSrc : scr.lightSrc;
-        textureLoader.load(url, (t) => {
-          if (disposed) {
-            t.dispose();
-            return;
-          }
-          t.colorSpace = THREE.SRGBColorSpace;
-          t.anisotropy = maxAniso;
-          texCache.set(url, t);
-        });
-      }
-    });
+    // Other screen textures load on demand when switching tabs,
+    // keeping initial hero boot to a single screenshot request.
 
     if (!isSoftwareGl) {
       renderer.compile(scene, camera);

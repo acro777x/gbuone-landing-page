@@ -39,8 +39,8 @@ export const HERO_SCREENS: AppScreenMeta[] = [
     title: 'Your day, surfaced first',
     caption:
       'Priority notice deck, 2×2 Quick Hub, live class progress, room-shift alerts, and device-only campus cards in one calm scroll.',
-    lightSrc: '/landing-shots/home-light.png',
-    darkSrc: '/landing-shots/home-dark.png',
+    lightSrc: '/landing-shots/home-light.webp',
+    darkSrc: '/landing-shots/home-dark.webp',
     highlightPoints: ['Stacked notice deck', 'Live class countdown', 'Dawn & Dusk horizon'],
   },
   {
@@ -49,8 +49,8 @@ export const HERO_SCREENS: AppScreenMeta[] = [
     title: 'Your week, even in the basement',
     caption:
       'Day, Week, and Compact views stored right on your phone. Room changes show in amber before you walk to the wrong building.',
-    lightSrc: '/landing-shots/timetable-light.png',
-    darkSrc: '/landing-shots/timetable-dark.png',
+    lightSrc: '/landing-shots/timetable-light.webp',
+    darkSrc: '/landing-shots/timetable-dark.webp',
     highlightPoints: ['Works fully offline', 'Amber room-shift notes', '10 min class alarm'],
   },
   {
@@ -59,8 +59,8 @@ export const HERO_SCREENS: AppScreenMeta[] = [
     title: 'Circulars, without the scroll',
     caption:
       'Filter by school, search any phrase across official circulars, and cache attached PDFs once to read offline before exams.',
-    lightSrc: '/landing-shots/notices-light.png',
-    darkSrc: '/landing-shots/notices-light.png',
+    lightSrc: '/landing-shots/notices-light.webp',
+    darkSrc: '/landing-shots/notices-light.webp',
     highlightPoints: ['School & category filters', 'Urgent pinned notices', 'Offline PDF caching'],
   },
   {
@@ -69,8 +69,8 @@ export const HERO_SCREENS: AppScreenMeta[] = [
     title: '841+ subjects of past papers',
     caption:
       'Browse Mid Sem, End Sem, and Back Papers with instant previews. Upload missing papers without an account to earn 50 points once approved.',
-    lightSrc: '/landing-shots/pyq-light.png',
-    darkSrc: '/landing-shots/pyq-dark.png',
+    lightSrc: '/landing-shots/pyq-light.webp',
+    darkSrc: '/landing-shots/pyq-dark.webp',
     highlightPoints: ['In-app PDF viewer', 'Guest paper uploads', 'Contributor podium'],
   },
   {
@@ -79,8 +79,8 @@ export const HERO_SCREENS: AppScreenMeta[] = [
     title: 'ID & Mess card, device only',
     caption:
       'Keep front and back photos of your university ID and mess card offline on your phone with a tactile 3D flip. Never uploaded anywhere.',
-    lightSrc: '/landing-shots/cards-light.png',
-    darkSrc: '/landing-shots/cards-dark.png',
+    lightSrc: '/landing-shots/cards-light.webp',
+    darkSrc: '/landing-shots/cards-dark.webp',
     highlightPoints: ['Zero cloud upload', '3D swipe-to-flip', 'Quick Home access'],
   },
 ];
@@ -114,8 +114,8 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Optional class alarm 10 minutes before start',
       'Local SQLite cache updated in the background',
     ],
-    lightSrc: '/landing-shots/timetable-light.png',
-    darkSrc: '/landing-shots/timetable-dark.png',
+    lightSrc: '/landing-shots/timetable-light.webp',
+    darkSrc: '/landing-shots/timetable-dark.webp',
   },
   {
     key: 'notices',
@@ -127,7 +127,7 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Bookmark important notices for quick recall',
       'School-specific feeds across all 8 GBU schools',
     ],
-    lightSrc: '/landing-shots/notices-light.png',
+    lightSrc: '/landing-shots/notices-light.webp',
   },
   {
     key: 'pyq',
@@ -139,8 +139,8 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Admin review queue keeps library clean',
       'Gold, silver, and bronze contributor podium',
     ],
-    lightSrc: '/landing-shots/pyq-light.png',
-    darkSrc: '/landing-shots/pyq-dark.png',
+    lightSrc: '/landing-shots/pyq-light.webp',
+    darkSrc: '/landing-shots/pyq-dark.webp',
   },
   {
     key: 'exams',
@@ -152,7 +152,7 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Direct Results Finder shortcut',
       '48-hour admit card collection reminder',
     ],
-    lightSrc: '/landing-shots/exams-light.png',
+    lightSrc: '/landing-shots/exams-light.webp',
   },
   {
     key: 'events',
@@ -164,7 +164,7 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Free vs. paid entry noted upfront',
       'Venue & coordinator contact details inline',
     ],
-    lightSrc: '/landing-shots/events-light.png',
+    lightSrc: '/landing-shots/events-light.webp',
   },
   {
     key: 'cards',
@@ -176,8 +176,8 @@ export const SHOWCASE_FEATURES: ShowcaseFeature[] = [
       'Zero server upload or cloud sync',
       'Instant launch straight from Home',
     ],
-    lightSrc: '/landing-shots/cards-light.png',
-    darkSrc: '/landing-shots/cards-dark.png',
+    lightSrc: '/landing-shots/cards-light.webp',
+    darkSrc: '/landing-shots/cards-dark.webp',
   },
 ];
 
