@@ -8,7 +8,8 @@
     "build": "vite build",
     "start": "tsx server.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test src/landing/landingData.test.ts"
+    "test": "tsx --test src/landing/landingData.test.ts",
+    "check:secrets": "node scripts/check-secrets.mjs"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

@@ -1,0 +1,41 @@
+name: Security & Build Guard
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: gbu-one-landing/package-lock.json
+
+      - name: Secret leak guard
+        working-directory: gbu-one-landing
+        run: npm run check:secrets
+
+      - name: Install dependencies
+        working-directory: gbu-one-landing
+        run: npm ci
+
+      - name: Typecheck
+        working-directory: gbu-one-landing
+        run: npm run typecheck
+
+      - name: Unit tests
+        working-directory: gbu-one-landing
+        run: npm test
+
+      - name: Production build
+        working-directory: gbu-one-landing
+        run: npm run build
