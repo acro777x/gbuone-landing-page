@@ -439,7 +439,7 @@ export function buildPhoneAssembly(initialDark: boolean, maxAnisotropy: number):
   group.add(usbPort);
 
   // 10. Subtle Architectural Halo Rings framing the colour-fade vibe
-  const haloPrimaryGeo = trackGeo(new THREE.TorusGeometry(2.34, 0.014, 12, 96));
+  const haloPrimaryGeo = trackGeo(new THREE.TorusGeometry(2.5, 0.016, 12, 96));
   const haloPrimaryMat = trackMat(
     new THREE.MeshStandardMaterial({
       color: initialDark ? 0xff8a4c : 0xea6a2a,
@@ -452,10 +452,10 @@ export function buildPhoneAssembly(initialDark: boolean, maxAnisotropy: number):
     }),
   );
   const haloRingPrimary = new THREE.Mesh(haloPrimaryGeo, haloPrimaryMat);
-  haloRingPrimary.position.set(0, 0.06, -0.55);
-  haloRingPrimary.rotation.set(0.32, 0.45, 0.2);
+  haloRingPrimary.position.set(0, 0.06, -1.1);
+  haloRingPrimary.rotation.set(0, 0, 0.2);
 
-  const haloSecondaryGeo = trackGeo(new THREE.TorusGeometry(2.68, 0.01, 12, 96));
+  const haloSecondaryGeo = trackGeo(new THREE.TorusGeometry(2.85, 0.012, 12, 96));
   const haloSecondaryMat = trackMat(
     new THREE.MeshStandardMaterial({
       color: initialDark ? 0x818cf8 : 0x6366f1,
@@ -468,8 +468,8 @@ export function buildPhoneAssembly(initialDark: boolean, maxAnisotropy: number):
     }),
   );
   const haloRingSecondary = new THREE.Mesh(haloSecondaryGeo, haloSecondaryMat);
-  haloRingSecondary.position.set(0, -0.1, -0.82);
-  haloRingSecondary.rotation.set(-0.4, -0.25, 0.6);
+  haloRingSecondary.position.set(0, -0.1, -1.45);
+  haloRingSecondary.rotation.set(0, 0, 0.6);
 
   // Soft radial contact shadow beneath the phone
   const shadowTex = trackTex(createContactShadowTexture());

@@ -112,7 +112,7 @@ export default function HeroPhone3D({
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(31, width / height, 0.1, 40);
-    camera.position.set(0, 0.1, 8.6);
+    camera.position.set(0, 0.1, 9.0);
     camera.lookAt(0, -0.05, 0);
 
     // Procedural Studio Environment for authentic titanium & sapphire reflections
@@ -263,7 +263,7 @@ export default function HeroPhone3D({
       const lambda = isSoftwareGl ? 18 : 6.2;
       currentRotX = THREE.MathUtils.damp(currentRotX, targetX, lambda, dt);
       currentRotY = THREE.MathUtils.damp(currentRotY, targetY, lambda, dt);
-      const bobTarget = Math.sin(elapsed * 1.15) * 0.085;
+      const bobTarget = Math.sin(elapsed * 1.15) * 0.045;
       currentFloatY = THREE.MathUtils.damp(currentFloatY, bobTarget, 5.5, dt);
 
       assembly.group.rotation.x = currentRotX;

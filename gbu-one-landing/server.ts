@@ -174,6 +174,15 @@ async function createServer() {
     }
   });
 
+  // Public email confirmation / password reset relay (from main landing repo).
+  // Captures one-time tokens before scrubbing the URL and relays them to gbuone://.
+  app.get('/auth/config.js', (_req: Request, res: Response) => {
+    res.type('application/javascript').sendFile(path.join(__dirname, 'public', 'auth', 'config.js'));
+  });
+  app.get(['/auth/confirm', '/auth/confirm/'], (_req: Request, res: Response) => {
+    res.sendFile(path.join(__dirname, 'public', 'auth', 'confirm', 'index.html'));
+  });
+
   if (!IS_PROD) {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
