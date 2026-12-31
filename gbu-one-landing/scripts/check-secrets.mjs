@@ -38,7 +38,7 @@ const SKIP_PATH = /(^|\/)node_modules\/|(^|\/)dist\/|(^|\/)main-repo\//;
 
 // Documentation may describe forbidden patterns with ellipses / placeholders.
 const DOC_FILES = /\.(md|txt)$/i;
-const DOC_PLACEHOLDER = /(sb_secret_(\.\.\.|…|REPLACE_ME|kSUtBv\.\.\.)|service_role|\bexample\b|\bnever\b|\brefus)/i;
+const DOC_PLACEHOLDER = /(sb_secret_(\.\.\.|…|REPLACE_ME)|service_role|\bexample\b|\bnever\b|\brefus)/i;
 
 const RULES = [
   {
