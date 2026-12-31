@@ -1,0 +1,9 @@
+# Cloned upstream reference repo (comparison only — not part of this project)
+main-repo/
+
+# Build output & local state
+gbu-one-landing/node_modules/
+gbu-one-landing/dist/
+gbu-one-landing/data/
+gbu-one-landing/.env
+gbu-one-landing/.env.local
