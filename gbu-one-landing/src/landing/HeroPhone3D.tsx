@@ -112,7 +112,7 @@ export default function HeroPhone3D({
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(31, width / height, 0.1, 40);
-    camera.position.set(0, 0.1, 9.8);
+    camera.position.set(0, 0.1, 8.6);
     camera.lookAt(0, -0.05, 0);
 
     // Procedural Studio Environment for authentic titanium & sapphire reflections
@@ -441,7 +441,7 @@ export default function HeroPhone3D({
     <div className="relative flex flex-col items-center w-full" data-three-mounted="true">
       <div
         ref={mountRef}
-        className="w-full h-[460px] lg:h-[520px] cursor-grab active:cursor-grabbing touch-none select-none"
+        className="w-full h-[520px] lg:h-[600px] cursor-grab active:cursor-grabbing touch-none select-none"
         aria-label="Interactive 3D preview of GBU One running on a smartphone. Drag to rotate."
         role="img"
       />

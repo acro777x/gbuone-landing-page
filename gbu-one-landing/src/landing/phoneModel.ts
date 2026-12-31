@@ -439,7 +439,7 @@ export function buildPhoneAssembly(initialDark: boolean, maxAnisotropy: number):
   group.add(usbPort);
 
   // 10. Subtle Architectural Halo Rings framing the colour-fade vibe
-  const haloPrimaryGeo = trackGeo(new THREE.TorusGeometry(2.58, 0.014, 12, 96));
+  const haloPrimaryGeo = trackGeo(new THREE.TorusGeometry(2.34, 0.014, 12, 96));
   const haloPrimaryMat = trackMat(
     new THREE.MeshStandardMaterial({
       color: initialDark ? 0xff8a4c : 0xea6a2a,
@@ -455,7 +455,7 @@ export function buildPhoneAssembly(initialDark: boolean, maxAnisotropy: number):
   haloRingPrimary.position.set(0, 0.06, -0.55);
   haloRingPrimary.rotation.set(0.32, 0.45, 0.2);
 
-  const haloSecondaryGeo = trackGeo(new THREE.TorusGeometry(2.96, 0.01, 12, 96));
+  const haloSecondaryGeo = trackGeo(new THREE.TorusGeometry(2.68, 0.01, 12, 96));
   const haloSecondaryMat = trackMat(
     new THREE.MeshStandardMaterial({
       color: initialDark ? 0x818cf8 : 0x6366f1,

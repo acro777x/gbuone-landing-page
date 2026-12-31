@@ -21,7 +21,7 @@ export function HeroPhoneLite({
 
   return (
     <div className="flex flex-col items-center w-full" data-three-mounted="false">
-      <div className="relative w-full max-w-[280px] sm:max-w-[300px]">
+      <div className="relative w-full max-w-[300px] sm:max-w-[340px]">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -inset-6 rounded-full opacity-55 blur-2xl"
