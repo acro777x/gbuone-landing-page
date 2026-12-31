@@ -1,0 +1,7 @@
+{
+  "name": "gbuone-landing-pages",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix gbu-one-landing ci && npm --prefix gbu-one-landing run build && node scripts/copy-auth.mjs"
+  }
+}
