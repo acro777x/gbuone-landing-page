@@ -1,3 +1,6 @@
 name = "gbuone-landing-page"
 compatibility_date = "2025-01-01"
-pages_build_output_dir = "gbu-one-landing/dist"
+
+[assets]
+directory = "gbu-one-landing/dist"
+not_found_handling = "single-page-application"
